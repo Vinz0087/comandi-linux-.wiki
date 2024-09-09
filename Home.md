@@ -92,6 +92,7 @@ Ecco una lista aggiornata dei comandi principali da sistemista Linux, con alcuni
 | `curl`      | Trasferisce dati da o verso un server               | `-O` (salva file), `-L` (segue redirect) | `curl -O url` (scarica file)               |
 | `wget`      | Scarica file da web                                 | `-O` (salva con nome), `-q` (quiet)      | `wget -q url` (scarica in modalità quiet)  |
 
+
 ### Utilità
 
 | Comando     | Descrizione                                         | Opzioni Principali                       | Esempi                                     |
@@ -99,7 +100,7 @@ Ecco una lista aggiornata dei comandi principali da sistemista Linux, con alcuni
 | `df`        | Mostra l'uso del disco                              | `-h` (leggibile)                         | `df -h` (uso disco leggibile)              |
 | `du`        | Mostra l'uso dello spazio per directory             | `-h` (leggibile), `-s` (sommario)        | `du -sh *` (sommario uso spazio)           |
 | `free`      | Mostra l'uso della memoria                          | `-h` (leggibile)                         | `free -h` (uso memoria leggibile)          |
-| `uptime`    | Mostra da quanto tempo il sistema è attivo          | -                                        | `uptime` (tempo attività sistema)          |
-| `dmesg`     | Mostra i messaggi del kernel                        | -                                        | `dmesg` (mostra log kernel)                |
+| `uptime`    | Mostra da quanto tempo il sistema è attivo          | -                                        | `uptime` (tempo di attività del sistema)   |
+| `dmesg`     | Mostra i messaggi del kernel                        | -                                        | `dmesg` (mostra log del kernel)            |
+| `tee`       | Salva l'input in un file e lo invia anche all'output standard | -                                        | `echo "Questo è un test" \| tee file.txt` (salva e mostra testo) <br> `some_long_command \| tee log.txt` (mostra e registra l'output di un comando lungo) <br> `cat file.txt \| tee file_copy.txt \| grep "pattern"` (duplica l'output e cerca un pattern) |
 
-Questi esempi coprono una vasta gamma di comandi fondamentali per la gestione di sistemi Linux, utili per sistemisti e amministratori di sistema.
