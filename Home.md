@@ -60,17 +60,18 @@ Ecco una lista aggiornata dei comandi principali da sistemista Linux, con alcuni
 | `nice`      | Esegue un comando con priorità modificata           | `-n` (valore)                            | `nice -n 10 command` (esegue con priorità bassa) |
 | `renice`    | Cambia la priorità di un processo in esecuzione     | -                                        | `renice 10 -p PID` (modifica priorità)     |
 
+
+
 ### Pacchetti
 
 | Comando     | Descrizione                                         | Opzioni Principali                       | Esempi                                     |
 |-------------|-----------------------------------------------------|------------------------------------------|--------------------------------------------|
 | `apt-get`   | Gestisce i pacchetti (installazione, aggiornamento, rimozione) | `install`, `update`, `remove`   | `apt-get install package` (installa pacchetto) |
-| `apt-cache` | Cerca pacchetti                                     | `search`, `show
-
-`                        | `apt-cache search package` (cerca pacchetto) |
+| `apt-cache` | Cerca pacchetti                                     | `search`, `show`                        | `apt-cache search package` (cerca pacchetto) |
 | `dpkg`      | Gestisce pacchetti Debian                           | `-i` (installa), `-r` (rimuove)          | `dpkg -i package.deb` (installa pacchetto) |
 | `yum`       | Gestisce i pacchetti su sistemi basati su Red Hat   | `install`, `update`, `remove`            | `yum install package` (installa pacchetto) |
 | `rpm`       | Gestisce pacchetti RPM                              | `-i` (installa), `-e` (rimuove)          | `rpm -i package.rpm` (installa pacchetto)  |
+
 
 ### Rete
 
